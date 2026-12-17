@@ -5,7 +5,7 @@ Run:  python generate_data.py      (recreates shopease.db from scratch)
 import random
 from datetime import date, timedelta
 
-from p1.db import DB_PATH, init_db, transaction
+from db import DB_PATH, init_db, transaction
 
 random.seed(42)
 TODAY = date.today()

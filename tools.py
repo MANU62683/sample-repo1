@@ -11,7 +11,7 @@ import sqlite3
 from datetime import date, datetime
 from pathlib import Path
 
-from p1.db import query, query_one, read, transaction
+from db import query, query_one, read, transaction
 
 BASE = Path(__file__).parent
 AUTO_REFUND_LIMIT = 300.00

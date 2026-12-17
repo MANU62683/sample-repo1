@@ -4,7 +4,7 @@ import re
 
 import streamlit as st
 
-import p1.agent as agent
+import agent
 import tools
 from db import query_one
 
